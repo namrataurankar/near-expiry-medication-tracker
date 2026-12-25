@@ -1,0 +1,7 @@
+id,name,din,lot_number,expiry_date,quantity,unit,storage,status
+1,Amoxicillin,2241234,AMX-2025A,2026-12-28,120,tablets,Room Temperature,active
+2,Ozempic 1 mg/dose,2400001,OZ24081,2026-12-20,5,units,Refrigerator,active
+3,Teva-Lenoltec No.3,2400003,TL30982,2027-02-10,1000,tablets,Room Temperature,active
+4,Humalog KwikPen,2400004,HUM55291,2027-12-23,8,units,Refrigerator,active
+5,Synthroid 25mcg,2400006,SYN10294,2027-03-28,500,tablets,Room Temperature,active
+6,Omnaris Nasal Spray,02278345,OMNA-6544,2028-12-25,35,units,Room Temperature,active
